@@ -13,7 +13,7 @@ From responsive user interfaces to APIs, databases, and deployment.
 <br/>
 
 <a href="https://akarstudio.store/">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/abdulrahman-omer-26526230a/">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/3kar-omer">LinkedIn</a> ·
 
 </div>
 
